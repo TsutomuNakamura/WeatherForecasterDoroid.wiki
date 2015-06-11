@@ -1,37 +1,37 @@
-# Oracle Java ‚ÌƒCƒ“ƒXƒg[ƒ‹
+# Oracle Java ã®ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«
 
-‰º‹Lƒy[ƒW‚æ‚èAOracle Java ‚ğƒ_ƒEƒ“ƒ[ƒh‚µ‚Ü‚·B
+ä¸‹è¨˜ãƒšãƒ¼ã‚¸ã‚ˆã‚Šã€Oracle Java ã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¾ã™ã€‚
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-2015/06/11 Œ»İAJava SE Development Kit 8u45(jdk-8u45-windows-x64.exe) ‚ªÅV”Å‚È‚Ì‚ÅA‚»‚ê‚ğƒ_ƒEƒ“ƒ[ƒh‚µ‚Ü‚·B
+2015/06/11 ç¾åœ¨ã€Java SE Development Kit 8u45(jdk-8u45-windows-x64.exe) ãŒæœ€æ–°ç‰ˆãªã®ã§ã€ãã‚Œã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¾ã™ã€‚
 
-ƒ_ƒEƒ“ƒ[ƒh‚µ‚½‚çAƒtƒ@ƒCƒ‹‚ğƒ_ƒuƒ‹ƒNƒŠƒbƒN‚µ‚ÄAOracle Java ‚ğƒCƒ“ƒXƒg[ƒ‹‚µ‚Ä‚­‚¾‚³‚¢B
-![Oracle Java 8](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0000.png)
+ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ãŸã‚‰ã€ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ãƒ€ãƒ–ãƒ«ã‚¯ãƒªãƒƒã‚¯ã—ã¦ã€Oracle Java ã‚’ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã—ã¦ãã ã•ã„ã€‚
+![Oracle Java 8](https://github.com/TsutomuNakamura/WeatherForecasterDoroid/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0000.png)
 
-ƒCƒ“ƒXƒg[ƒ‹è‡‚É‚Â‚¢‚Ä‚ÍA‰æ–Ê‚Ìw¦’Ê‚èÀs‚·‚ê‚Î—Ç‚¢‚Ì‚ÅAÚ‚µ‚¢à–¾‚ÍŠ„ˆ¤‚µ‚Ü‚·B
-ƒCƒ“ƒXƒg[ƒ‹‚ªŠ®—¹‚µ‚½‚çA•Â‚¶‚é‚ğƒNƒŠƒbƒN‚µ‚ÄAƒEƒBƒ“ƒhƒE‚ğ•Â‚¶‚Ä‚­‚¾‚³‚¢B
-![•Â‚¶‚éƒ{ƒ^ƒ“‚ğƒNƒŠƒbƒN‚·‚é](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0001.png)
+ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«æ‰‹é †ã«ã¤ã„ã¦ã¯ã€ç”»é¢ã®æŒ‡ç¤ºé€šã‚Šå®Ÿè¡Œã™ã‚Œã°è‰¯ã„ã®ã§ã€è©³ã—ã„èª¬æ˜ã¯å‰²æ„›ã—ã¾ã™ã€‚
+ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ãŒå®Œäº†ã—ãŸã‚‰ã€é–‰ã˜ã‚‹ã‚’ã‚¯ãƒªãƒƒã‚¯ã—ã¦ã€ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã‚’é–‰ã˜ã¦ãã ã•ã„ã€‚
+![é–‰ã˜ã‚‹ãƒœã‚¿ãƒ³ã‚’ã‚¯ãƒªãƒƒã‚¯ã™ã‚‹](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0001.png)
 
-# Android Studio ‚Ìƒ_ƒEƒ“ƒ[ƒh
-‰º‹LAndroid Studio ‚Ìƒy[ƒW‚æ‚èAWindows ”Å‚ÌAndroid Studio ‚ğƒ_ƒEƒ“ƒ[ƒh‚µ‚Ü‚·B
+# Android Studio ã®ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰
+ä¸‹è¨˜Android Studio ã®ãƒšãƒ¼ã‚¸ã‚ˆã‚Šã€Windows ç‰ˆã®Android Studio ã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¾ã™ã€‚
 
-![Android Studio ‚Ìƒ_ƒEƒ“ƒ[ƒh](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0002.png)
+![Android Studio ã®ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0002.png)
 
-ƒ_ƒEƒ“ƒ[ƒh‚ªŠ®—¹‚µ‚½‚çAƒAƒCƒRƒ“‚ğƒ_ƒuƒ‹ƒNƒŠƒbƒN‚µ‚ÄƒCƒ“ƒXƒg[ƒ‹‚ğŠJn‚µ‚Ü‚·B
-‰æ–Ê‚Ìw¦’Ê‚èÀs‚·‚ê‚Î—Ç‚¢‚Ì‚ÅA‚±‚¿‚ç‚ÌÚ‚µ‚¢à–¾‚àŠ„ˆ¤‚µ‚Ü‚·B
+ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãŒå®Œäº†ã—ãŸã‚‰ã€ã‚¢ã‚¤ã‚³ãƒ³ã‚’ãƒ€ãƒ–ãƒ«ã‚¯ãƒªãƒƒã‚¯ã—ã¦ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã‚’é–‹å§‹ã—ã¾ã™ã€‚
+ç”»é¢ã®æŒ‡ç¤ºé€šã‚Šå®Ÿè¡Œã™ã‚Œã°è‰¯ã„ã®ã§ã€ã“ã¡ã‚‰ã®è©³ã—ã„èª¬æ˜ã‚‚å‰²æ„›ã—ã¾ã™ã€‚
 
-![Android Studio ‚Ìƒ_ƒEƒ“ƒ[ƒh](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0003.png)
-![ƒCƒ“ƒXƒg[ƒ‹‚·‚éƒRƒ“ƒ|[ƒlƒ“ƒg](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0004.png)
-![‹K–ñ“¯ˆÓ](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0005.png)
-![ƒCƒ“ƒXƒg[ƒ‹æ‚Ì‘I‘ğ](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0006.png)
-![ƒGƒ~ƒ…ƒŒ[ƒ^‚ÌƒZƒbƒgƒAƒbƒv](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0007.png)
-![ƒXƒ^[ƒgƒƒjƒ…[](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0008.png)
+![Android Studio ã®ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0003.png)
+![ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã™ã‚‹ã‚³ãƒ³ãƒãƒ¼ãƒãƒ³ãƒˆ](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0004.png)
+![è¦ç´„åŒæ„](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0005.png)
+![ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«å…ˆã®é¸æŠ](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0006.png)
+![ã‚¨ãƒŸãƒ¥ãƒ¬ãƒ¼ã‚¿ã®ã‚»ãƒƒãƒˆã‚¢ãƒƒãƒ—](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0007.png)
+![ã‚¹ã‚¿ãƒ¼ãƒˆãƒ¡ãƒ‹ãƒ¥ãƒ¼](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0008.png)
 ![Finish](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0009.png)
 
-ƒCƒ“ƒXƒg[ƒ‹‚ªŠ®—¹‚µ‚½‚çAFinish ƒ{ƒ^ƒ“‚ğ‰Ÿ‰º‚µ‚ÄƒEƒBƒ“ƒhƒE‚ğ•Â‚¶‚Ä‚­‚¾‚³‚¢B
-‰‚ß‚ÄAndroid Studio ‚ğ‹N“®‚·‚é‚ÆA‰Šúİ’è‚ÌƒEƒBƒU[ƒh‚ªŠJ‚­‚Ì‚ÅAD‚İ‚Ìİ’è‚ğs‚Á‚Ä‚­‚¾‚³‚¢B
+ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ãŒå®Œäº†ã—ãŸã‚‰ã€Finish ãƒœã‚¿ãƒ³ã‚’æŠ¼ä¸‹ã—ã¦ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã‚’é–‰ã˜ã¦ãã ã•ã„ã€‚
+åˆã‚ã¦Android Studio ã‚’èµ·å‹•ã™ã‚‹ã¨ã€åˆæœŸè¨­å®šã®ã‚¦ã‚£ã‚¶ãƒ¼ãƒ‰ãŒé–‹ãã®ã§ã€å¥½ã¿ã®è¨­å®šã‚’è¡Œã£ã¦ãã ã•ã„ã€‚
 
-![‰Šúİ’è](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0010.png)
-![‰Šúİ’èŠ®—¹](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0013.png)
+![åˆæœŸè¨­å®š](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0010.png)
+![åˆæœŸè¨­å®šå®Œäº†](/wiki/img/InstallStudio_forWin7/InstallStudio_Win7_0013.png)
 
-ˆÈã‚ÅAWin7 ‚Ö‚ÌAndroid Studio ‚ÌƒCƒ“ƒXƒg[ƒ‹‚ÍŠ®—¹‚Å‚·B
+ä»¥ä¸Šã§ã€Win7 ã¸ã®Android Studio ã®ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã¯å®Œäº†ã§ã™ã€‚
