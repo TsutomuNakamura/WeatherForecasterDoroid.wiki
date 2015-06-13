@@ -1,4 +1,4 @@
 # インデックス
-[Windows7 の環境設定](wiki/pages/install_win7.md)
+[Windows7 の環境設定](https://github.com/TsutomuNakamura/WeatherForecasterDoroid/wiki/install_win7)
 
 
